@@ -13,4 +13,10 @@ overflow: hidden;
 width: 570px;
 
 }
+h1{
+    
+font-family: 'Cinzel', serif;
+height: 30px;
+  -webkit-text-stroke: 0.00005px rgb(138, 2, 2);
+}
     
