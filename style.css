@@ -1,8 +1,8 @@
 body{
     background-color: rgb(129, 125, 118);
-        transform: scale(1.10);
+        transform: scale(0.9);
     transform-origin: top left;
-    width: 80%;
+    width: 100%;
     
 
 }
