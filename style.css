@@ -33,6 +33,16 @@ opacity: 30%;
 
 }
 
+.habilidades ul{
+    list-style: none;
+    padding: 0;
+    
+}
+
+.habilidades li{
+    margin: 5px 0;
+  color: rgb(255, 255, 255);
+}
 
 
 
