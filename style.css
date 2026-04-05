@@ -26,16 +26,19 @@ opacity: 30%;
     margin-bottom: 100px;
   
 }
+.habilidades{
+    color: white;
+     font-size: 24px;
+     font-family: "Playfair Display", serif;
+
+}
+
+
+
 
 h1{
 font-family: 'Cinzel', serif;
 height: 30px;
   -webkit-text-stroke: 0.00005px rgb(138, 2, 2);
 }
-
-.habilidades{
-  width:100px ;
-  color: rgb(255, 255, 255);
-}
-
 
