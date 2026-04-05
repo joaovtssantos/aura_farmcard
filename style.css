@@ -1,8 +1,10 @@
 body{
-    background-color: rgb(129, 125, 118);
+    background-color: rgb(0, 0, 0);
         transform: scale(0.9);
     transform-origin: top left;
     width: 100%;
+    background: url("Olhos\ Assustadores.gif") no-repeat center center;
+    background-size: cover;
     
 
 }
@@ -12,7 +14,7 @@ border-radius: 20px;
 background-color: rgb(12, 12, 12);
 text-align: center;
 overflow: hidden;
-
+ margin: 50px auto;
 }
 
 .card img{
