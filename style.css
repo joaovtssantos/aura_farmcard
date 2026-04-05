@@ -49,8 +49,12 @@ opacity: 30%;
     padding: 15px;
     margin-top: 20px;
     border-top: 1px solid #444;
+    font-size: 20px;
 }
  
+.caracteristicas strong{
+   color: rgb(138, 2, 2);
+}
 
 
 h1{
