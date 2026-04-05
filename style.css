@@ -44,6 +44,13 @@ opacity: 30%;
   color: rgb(255, 255, 255);
 }
 
+.caracteristicas {
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 1px solid #444;
+}
+ 
 
 
 h1{
